@@ -14,6 +14,7 @@ const ClientePrioridad = ({ apiUrl }) => {
     "/assets/propaganda6.jpeg",
     "/assets/propaganda7.jpeg",
     "/assets/propaganda2.jpeg",
+    "/assets/propaganda3.jpeg",
     "/assets/puntosblow.jpeg",
     "/assets/puntosblow2.jpeg",
   ];
