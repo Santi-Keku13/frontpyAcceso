@@ -10,6 +10,7 @@ const Cliente = ({ apiUrl }) => {
 
   // --- CONFIGURACIÓN DEL CARRUSEL ---
   const imagenesPropaganda = [
+    "/assets/propaganda1.jpeg",
     "/assets/MODO.jpeg",
     "/assets/propaganda6.jpeg",
     "/assets/propaganda7.jpeg",
